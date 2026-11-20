@@ -21,7 +21,7 @@
   {
     "tag": "SPARK", "venue": "ACMMM", "venue_full": "ACMMM 2026", "year": "2026", "type": "conf",
     "title": "SPARK: Learning Task-Specific Semantic from Vision-Language Models for Data-Scarce Knowledge Distillation",
-    "authors": "Zihan Cheng, Xuewan He, Zixiao Hu, Tianyu Li, Jielei Wang, <b>Tao He<b>, Guoming Lu, Guoqing Wang",
+    "authors": "Zihan Cheng, Xuewan He, Zixiao Hu, Tianyu Li, Jielei Wang, Tao He, Guoming Lu, Guoqing Wang",
     "fig": "figs/SPARK.png",
     "links": [{"label": "<b>the Best Paper Award<b>", "url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3835674"},
     ]
