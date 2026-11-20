@@ -8,6 +8,7 @@
        {"label": "Code", "url": "https://github.com/Js183/BRACE"},
     ]
   },
+  
   {
     "tag": "C2R", "venue": "ICML", "venue_full": "ICML 2026", "year": "2026", "type": "conf",
     "title": "Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?",
@@ -15,6 +16,14 @@
     "fig": "figs/c2r.png",
     "links": [{"label": "Paper", "url": "https://arxiv.org/abs/2605.20606"},
     {"label": "Oral~0.7%"}, {"label": "Code", "url": "https://github.com/aether-hang/retaplus"}, 
+    ]
+  },
+  {
+    "tag": "SPARK", "venue": "ACMMM", "venue_full": "ACMMM 2026", "year": "2026", "type": "conf",
+    "title": "SPARK: Learning Task-Specific Semantic from Vision-Language Models for Data-Scarce Knowledge Distillation",
+    "authors": "Zihan Cheng, Xuewan He, Zixiao Hu, Tianyu Li, Jielei Wang, <b>Tao He<b>, Guoming Lu, Guoqing Wang",
+    "fig": "figs/SPARK.png",
+    "links": [{"label": "<b>the Best Paper Award<b>", "url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3835674"},
     ]
   },
   {
