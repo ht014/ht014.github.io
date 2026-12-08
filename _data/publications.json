@@ -1,5 +1,14 @@
 [
   {
+    "tag": "BiGT", "venue": "TIP", "venue_full": "IEEE Transactions on Image Processing 2026", "year": "2026", "type": "jour",
+    "title": "Beyond Boxes: Toward SHOI with Interactive Graph Reasoning and Agent-Based Query Learning",
+    "authors": "Xin Hu, Ke Qin, Wen Yin, Guiduo Duan, Ming Li, Guangchun Luo, Fei Richard Yu, Tao He*",
+    "fig": "figs/BiGT.png",
+    "links": [{"label": "Paper", "url": "null"},
+       {"label": "Code", "url": "ttps://github.com/8078qwe/SHOI"},
+    ]
+  },
+  {
     "tag": "BRACE", "venue": "NeurIPS", "venue_full": "NeurIPS 2026", "year": "2026", "type": "conf",
     "title": "BRACE: Bipolar Reference-Aware Calibration and Estimation for Incomplete Multimodal Learning",
     "authors": "Ruiting Dai, Zesen Cai, XiaoYu Zhao, Yiting Huang, Lisi Mo, Ming Li, Tao He*",
