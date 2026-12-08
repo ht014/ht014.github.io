@@ -1,5 +1,19 @@
 [
   {
+    "venue": "TIP",
+    "year": "2026",
+    "count": 1,
+    "type": "jour",
+    "text": "paper accepted on <b>Human-object Interaction Detection</b>"
+  },
+  {
+    "venue": "AAAI",
+    "year": "2026",
+    "count": 1,
+    "type": "conf",
+    "text": "paper accepted on <b>AI-generated Image Detection</b>."
+  },
+  {
     "venue": "NeurIPS",
     "year": "2026",
     "count": 2,
@@ -40,13 +54,6 @@
     "count": 1,
     "type": "conf",
     "text": "paper accepted on <b>Incomplete Multimodal Learning</b>."
-  },
-  {
-    "venue": "AAAI",
-    "year": "2026",
-    "count": 1,
-    "type": "conf",
-    "text": "paper accepted on <b>Visual Emotion Recognition</b>."
   },
   {
     "venue": "ICCV",
